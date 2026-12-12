@@ -1,0 +1,19 @@
+KICKSAFER – ZWEIKAMPF-ANIMATION (ARBEITSKOPIE)
+
+Diese Arbeitskopie enthält die tatsächliche, momentan über restore.js?v=6 eingebundene Animation und ihre Bilddateien. Der kurze HTML-Code aus der Safari-Webarchive war nur ein Verweis auf restore.js.
+
+Dateien:
+- index.html: eigenständige Vorschauseite
+- restore.js: Scroll-Logik, Szenenablauf und Darstellung
+- *.png und *.webp: benötigte Original-Bilddateien aus der bestehenden Animation
+
+An Google AI Studio Build:
+„Nutze dieses Projekt als Ausgangspunkt. Lies zuerst index.html und restore.js und erkenne die vorhandenen Bilddateien. Erhalte die bestehende Animation, ihre Bilddateien, den Spielablauf und die Steuerung über das Scrollen. Ändere nur die Punkte, die ich anschließend ausdrücklich nenne. Erstelle keine zusätzlichen Arme oder Beine an den Figuren. Achte auf saubere, flüssige Bewegungen, lesbare Texte und die Darstellung auf Desktop und iPhone. Zeige mir eine Vorschau und nenne konkret alle geänderten Dateien. Die Live-Seite kicksafer.de ist dadurch noch nicht aktualisiert.“
+
+Wichtig: Ein Textfeld allein ist kein verlässlicher Weg für alle Bilddateien. Verwende in AI Studio die Projektdateien zusammen. Wenn deine Oberfläche einen Import aus GitHub anbietet, kannst du sie in ein eigenes Repository hochladen und dort importieren; alternativ füge die Dateien in ein vorhandenes Projekt ein.
+
+Auf kicksafer.de wird derzeit geladen:
+<div id="kicksafer-animation"></div>
+<script src="https://kicksafer-animation-einbindung-dean.wellpastry4.chatgpt.site/restore.js?v=6" defer></script>
+
+Eine Änderung dieser lokalen Kopie verändert die Live-Seite nicht automatisch.
